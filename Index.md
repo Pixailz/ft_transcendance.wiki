@@ -1,5 +1,3 @@
-# Index
-
 1. [HowTo](https://github.com/Pixailz/ft_transcendence/wiki/HowTo)
     1. [Run](https://github.com/Pixailz/ft_transcendence/wiki/HowTo#run)
         1. [Install latest docker engine](https://github.com/Pixailz/ft_transcendence/wiki/HowTo#install-latest-docker-engine)
