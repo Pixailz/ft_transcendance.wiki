@@ -1,4 +1,4 @@
-# HowTo Run
+# Run
 
 ## Install latest docker engine
 a full tutorial for each distribution / os on how to install docker engine could be found [here](https://docs.docker.com/engine/install/)
@@ -11,7 +11,7 @@ simply invoke docker compose up on the root folder, like so:
 simply invoke docker compose up on the root folder, specifying the docker-compose-dev.yaml file, like so:
 `docker compose -f docker-compose-dev.yaml up --build`
 
-# HowTo Commit
+# Commit
 
 ## Commits
 
